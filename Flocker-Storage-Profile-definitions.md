@@ -1,4 +1,4 @@
-Flocker has added a feature to provide volume level storage profiles.
+ClusterHQ has added a feature to provide volume level storage profiles.
 We have now added support for these volume profiles as well and this is what volume configuration looks like for each of these profiles:  
 
 1. GOLD  
